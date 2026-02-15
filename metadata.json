@@ -1,0 +1,8 @@
+{
+  "name": "Creativity ",
+  "description": "A world-class universal AI developed by Sandesh Adhikari from NPj. Expert in academics, creative arts, coding, and general life assistance with unlimited file processing and image generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
